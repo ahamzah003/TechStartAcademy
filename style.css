@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333333;
+}
+
+header {
+    background-color: #e8eef5;
+    padding: 20px 30px;
+}
+
+h1 {
+    color: navy;
+    margin: 0;
+}
+
+h2 {
+    color: teal;
+}
+
+.course-card {
+    background-color: #f0f8ff;
+    padding: 20px;
+    border: 1px solid #b4c6da;
+    margin: 0 0 20px;
+}
+
+.course-card h3 {
+    color: navy;
+    margin: 0 0 10px;
+}
+
+.course-card p {
+    margin: 0;
+    font-size: 16px;
+}
+
+p {
+    font-size: 18px;
+}
+
+#hero {
+    background-color: #f0f8ff;
+    padding: 40px 30px;
+}
+
+#hero p {
+    font-size: 22px;
+}
+
+footer {
+    text-align: center;
+    color: #666666;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+footer a {
+    color: inherit;
+}
+
+#courses, #enroll {
+    padding: 30px;
+}
+
+form {
+    background-color: #f0f8ff;
+    padding: 20px;
+    border: 1px solid #b4c6da;
+    margin-top: 20px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+form input, form select {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b4c6da;
+    margin-bottom: 20px;
+    font-size: 16px;
+    background-color: white;
+}
+
+form button {
+    display: block;
+    width: 100%;
+    color: white;
+    background-color: navy;
+    padding: 12px 20px;
+    border: none;
+    font-size: 16px;
+}
+
+ul {
+    list-style-type: none;
+}

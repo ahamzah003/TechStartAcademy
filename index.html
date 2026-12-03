@@ -1,0 +1,73 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStart Academy</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header id="header">
+        <h1>TechStart Academy</h1>
+        <nav>
+            <ul>
+                <li>
+                    <a href="#">Home</a>
+                </li>
+                <li>
+                    <a href="#courses">Courses</a>
+                </li>
+                <li>
+                    <a href="#enroll">Enroll</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="hero">
+            <div>
+                <h2>Learn Tech Skills for Your Future</h2>
+                <p>Start your technology journey with beginner-friendly training.</p>
+                <a href="#courses">Explore Courses</a>
+            </div>
+        </section>
+        <section id="courses">
+            <h2>Our Courses</h2>
+            <article class="course-card">
+                <h3>Web Development</h3>
+                <p>Learn to build modern websites using HTML, CSS, and JavaScript.</p>
+            </article>
+            <article class="course-card">
+                <h3>Data Analytics</h3>
+                <p>Learn to analyze and visualize data to support decision-making.</p>
+            </article>
+            <article class="course-card">
+                <h3>Artificial Intelligence</h3>
+                <p>Explore the fundamentals of AI and machine learning.</p>
+            </article>
+        </section>
+        <section id="enroll">
+            <h2>Enroll Today</h2>
+            <p>Complete the form below to express your interest in our courses.</p>
+            <form>
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name" name="full-name" placeholder="Enter your full name" required>
+                <label for="email-address">Email Address</label>
+                <input type="email" id="email-address" name="email-address" placeholder="Enter your email address" required>
+                <label for="select-courses">Preferred Course</label>
+                <select id="select-courses" name="preferred-course" required>
+                    <option value="" selected disabled>Select a course</option>
+                    <option value="wd">Web Development</option>
+                    <option value="da">Data Analytics</option>
+                    <option value="ai">Artificial Intelligence</option>
+                </select>
+                <button type="submit">Submit Enrollment</button>
+            </form>
+        </section>
+    </main>
+    <footer id="footer">
+        <p>&copy; 2026 TechStart Academy. All rights reserved.</p>
+        <a href="#header">Back to Top</a>
+    </footer>
+</body>
+</html>
